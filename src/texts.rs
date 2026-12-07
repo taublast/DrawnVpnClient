@@ -98,6 +98,7 @@ pub struct Texts {
     pub version: &'static str,
     pub built_with: &'static str,
     pub report_issue: &'static str,
+    pub made_by: &'static str,
 }
 
 impl Texts {
@@ -164,6 +165,7 @@ pub static EN: Texts = Texts {
     version: "Version",
     built_with: "Built with",
     report_issue: "Report an issue",
+    made_by: "Made by father of Anya and Volodia to communicate with his children.",
 };
 
 pub static RU: Texts = Texts {
@@ -223,4 +225,5 @@ pub static RU: Texts = Texts {
     version: "Версия",
     built_with: "Сделано на",
     report_issue: "Сообщить о проблеме",
+    made_by: "Сделал папа Ани и Володи, чтобы общаться со своими детьми",
 };

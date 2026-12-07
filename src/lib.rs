@@ -1222,6 +1222,14 @@ fn settings_page(app: &mut App) -> Build<SkiaLayout> {
             pill_button(ICON_CODE, |_| "GitHub").on_tapped(|_me, _app: &mut App, _cx| platform::open_url(REPO)),
             pill_button(ICON_BUG, |app| app.t().report_issue).on_tapped(|_me, _app: &mut App, _cx| platform::open_url(&format!("{REPO}/issues/new"))),
         )),
+        // Why the app exists: last, like a signature under the About section.
+        SkiaLabel::new("")
+            .font_size(14)
+            .text_color(rgb(MUTED))
+            .horizontal_text_alignment(TextAlignment::Center)
+            .fill_x()
+            .margin((0, 16, 0, 0))
+            .observe(|me, app: &App| me.set_text(app.t().made_by)),
     ))
 }
 
